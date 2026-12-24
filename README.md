@@ -1,5 +1,6 @@
 # Tesla-RoadsterDash-Local-Browser-Version
 a fanmade local copy of roadersterdash (for (ONLY LOCALLY) modding and testing purposes)
+do NOT mistake me for the creator of Roadster Dash, i am not stealing their work, i simply am allowing you to play the game locally
 
 
 # 🚗 Roadster Dash – Local Setup & Mod Menu
