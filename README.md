@@ -35,7 +35,7 @@ A few things to keep in mind before playing:
 ---
 
 ## 🚀 Getting started
-
+run `settings.bat` 
 3. Select `1` for the **Original Version** (no Modifications!), `2` For **Local Only** (the only modification is that almost all features are unlocked like the store), `3` for **Mod Menu** 🎮
 
 4. Once you've chosen your mode, close the settings window.
