@@ -43,6 +43,8 @@ A few things to keep in mind before playing:
 4. Open `run.bat`.
 5. The game should launch in your browser at `http://localhost:8000`.
 
+Press F8 to open the mod menu.
+
 ### 🛑 Stopping the local server
 
 To stop the server, simply press `Ctrl + C` in the server window.
