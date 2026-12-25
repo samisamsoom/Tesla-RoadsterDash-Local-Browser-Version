@@ -3,7 +3,7 @@ a fanmade local copy of Roadsterster Dash (for (ONLY LOCALLY) modding and testin
 
 do NOT mistake me for the creator of Roadster Dash, i am not stealing their work , i simply am allowing you to play the game locally
 
-the original (non local) port is here: https://roadsterdash.com/
+the original (non local) version is here: https://roadsterdash.com/
 
 
 # 🚗 Roadster Dash – Local Setup & Mod Menu
